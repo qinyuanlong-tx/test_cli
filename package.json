@@ -1,0 +1,16 @@
+{
+  "name": "test-cli",
+  "version": "1.1.0",
+  "description": "A zero-dependency Node.js CLI with a greet command",
+  "main": "cli.js",
+  "bin": {
+    "greet": "cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
